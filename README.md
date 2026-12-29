@@ -2,6 +2,8 @@
 
 **Pragyan Mohanty — roll 24250**
 
+**Contributor:** Bipra Bhanu Mohanty, IIT Bombay ([biprabhanu](https://github.com/biprabhanu)): project idea, background reading and report
+
 A person imagines a movement (left hand, right hand, feet, tongue). An EEG decoder turns that into a driving command, but the decoder is wrong more than half the time and slow. This project asks: **how much control should the user get, and how much should an autopilot take, so the wheelchair still reaches its goal safely?**
 
 The project has two parts, one notebook each:
